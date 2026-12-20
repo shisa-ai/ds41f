@@ -14,6 +14,10 @@ As of September 13, 2026:
 
 Measurements are in the [optimization results](docs/OPTIMIZE-RESULTS.md); the work plan is in [OPTIMIZE.md](docs/OPTIMIZE.md).
 
+A separate [SM120 campaign plan](docs/SM120-CAMPAIGN.md) covers DeepInfer porting,
+PCIe communication, and expert placement on four RTX PRO 6000 Blackwell GPUs.
+It records hardware inventory and proposed validation gates, not SM120 performance results.
+
 ## Design
 
 One thread owns the model and executes every step. Requests enter through `api`,
